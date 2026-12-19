@@ -63,5 +63,6 @@ python Basic_chat_bot.py
 
 ## 👤 Author
 
-[your name]
+Yitayal Asaye
+
 CodeAlpha Python Programming Intern
