@@ -2,9 +2,7 @@
 # Basic Chatbot
 
 A simple rule-based chatbot built with Python.
-This is **Task 4** of the **CodeAlpha Python Programming Internship**.
 
-## Description
 
 The chatbot reads the user's message and replies based on predefined rules.
 It cleans the input with `lower()` and `strip()`, so "Hello", "HELLO" and " hello " are all understood.
