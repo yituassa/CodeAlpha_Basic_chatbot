@@ -31,10 +31,8 @@ Bot: I'm a simple Python chatbot.
 You: bye
 Bot: Goodbye!
 ```
+I Used
 
-## 🛠️ Technologies Used
-
-- Python 3
 - Functions
 - `if / elif / else` statements
 - String methods (`lower()`, `strip()`)
@@ -47,7 +45,7 @@ Bot: Goodbye!
 4. Run:
 
 ```bash
-python Basic_chat_bot.py
+python Basic_chatbot.py
 ```
 
 5. Type your message and press Enter. Type `bye` to exit.
