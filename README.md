@@ -31,11 +31,13 @@ Bot: I'm a simple Python chatbot.
 You: bye
 Bot: Goodbye!
 ```
-I Used
+## 🛠️ Technologies Used
 
+- Python 3
 - Functions
 - `if / elif / else` statements
 - String methods (`lower()`, `strip()`)
+
 
 ## ▶️ How to Run
 
